@@ -24,7 +24,7 @@ def main():
     matrix_mult: MatrixMultiplier
 
     # Load matrices
-    u_matrix, g_matrix = load_matrices('./sistema_peliculas.xlsx')
+    u_matrix, g_matrix = load_matrices('./movies_system.xlsx')
 
     # Create object
     matrix_mult= MatrixMultiplier(u_matrix, g_matrix)
